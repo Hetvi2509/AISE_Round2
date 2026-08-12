@@ -1,0 +1,16 @@
+crop,index,n,pearson_r,p_value,significant,r2_lin,r2_quad,curvature,curv_p,verdict
+Bajra,NDVI_sep,64,0.763,2.334e-13,YES,0.582,0.629,212.5,7.592e-03,U-shaped (linear test invalid)
+Bajra,NDRE_sep,64,0.784,1.735e-14,YES,0.615,0.625,144.6,2.197e-01,linear
+Bajra,GNDVI_sep,64,0.763,2.294e-13,YES,0.582,0.595,192.1,1.799e-01,linear
+Cotton,NDVI_sep,333,0.278,2.400e-07,YES,0.078,0.087,121.6,6.020e-02,linear
+Cotton,NDRE_sep,333,0.27,5.701e-07,YES,0.073,0.078,128.8,1.806e-01,linear
+Cotton,GNDVI_sep,333,0.249,4.123e-06,YES,0.062,0.069,169.6,1.217e-01,linear
+Groundnut,NDVI_sep,130,0.098,2.671e-01,no,0.01,0.01,12.6,8.947e-01,no relation
+Groundnut,NDRE_sep,130,0.129,1.422e-01,no,0.017,0.019,92.5,5.850e-01,no relation
+Groundnut,GNDVI_sep,130,0.105,2.364e-01,no,0.011,0.017,160.5,3.934e-01,no relation
+Maize,NDVI_sep,87,0.308,3.661e-03,YES,0.095,0.102,-110.3,4.201e-01,linear
+Maize,NDRE_sep,87,0.28,8.714e-03,YES,0.078,0.081,-133.0,6.254e-01,linear
+Maize,GNDVI_sep,87,0.225,3.606e-02,YES,0.051,0.055,146.2,5.546e-01,linear
+Rice,NDVI_sep,99,-0.077,4.474e-01,no,0.006,0.114,363.2,8.926e-04,U-shaped (linear test invalid)
+Rice,NDRE_sep,99,-0.055,5.913e-01,no,0.003,0.1,652.7,1.758e-03,U-shaped (linear test invalid)
+Rice,GNDVI_sep,99,-0.055,5.871e-01,no,0.003,0.056,474.3,2.274e-02,U-shaped (linear test invalid)

@@ -1,0 +1,6 @@
+crop,tier,evidence_score,basis,label_source
+Rice,HIGH,4/5,optical r=+0.29; yield r=+0.62; 80% measured labels,measured
+Cotton,MEDIUM,3/5,optical r=+0.38; yield r=+0.64; 29% measured labels,prior-driven
+Maize,HIGH,4/5,optical r=+0.26; yield r=+0.55; 52% measured labels,measured
+Bajra,HIGH,5/5,optical r=+0.84; yield r=+0.79; 69% measured labels,measured
+Groundnut,HIGH,5/5,optical r=+0.51; yield r=+0.61; 52% measured labels,measured

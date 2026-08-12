@@ -1,0 +1,8 @@
+relationship,n,pearson_r,spearman_rho,p_value,significant
+health vs yield (core diagnostic),902,0.426,0.394,4.54e-41,YES
+WCM vigor vs yield,902,0.303,0.434,1.32e-20,YES
+uniformity vs yield,902,0.011,-0.014,7.42e-01,no
+trajectory shape vs yield,900,-0.283,-0.145,4.80e-18,YES
+health vs field size (must be ~0),945,0.119,0.03,2.40e-04,YES
+health vs Sentinel-2 NDVI (INDEPENDENT),913,0.392,0.382,6.76e-35,YES
+health vs Sentinel-2 NDRE (INDEPENDENT),913,0.393,0.366,3.84e-35,YES

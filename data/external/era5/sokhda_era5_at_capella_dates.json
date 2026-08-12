@@ -1,0 +1,22 @@
+{
+  "2025-06-06": {
+    "temperature_2m": 305.9408121626506,
+    "total_precipitation_sum": 1.7326931620753088e-07,
+    "volumetric_soil_water_layer_1": 0.14199178533036577
+  },
+  "2025-06-19": {
+    "temperature_2m": 302.1387523976407,
+    "total_precipitation_sum": 0.0021682922230210414,
+    "volumetric_soil_water_layer_1": 0.40834159259648284
+  },
+  "2025-08-14": {
+    "temperature_2m": 300.62343795539795,
+    "total_precipitation_sum": 0.004243727964019238,
+    "volumetric_soil_water_layer_1": 0.36194972844086876
+  },
+  "2025-10-13": {
+    "temperature_2m": 298.4408936611441,
+    "total_precipitation_sum": 4.276632239452738e-07,
+    "volumetric_soil_water_layer_1": 0.2574924202852471
+  }
+}

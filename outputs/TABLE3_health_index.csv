@@ -1,0 +1,6 @@
+crop_type,n_farms,mean_health,median_health,std_health,min_health,max_health,n_high_conf,n_low_conf,signal_r2,reliability
+Rice,130,50.08,50.0,2.35,46,54,0,0,0.0865,MODERATE
+Cotton,448,50.31,50.0,3.07,43,57,0,45,0.1476,MODERATE
+Maize,128,49.91,50.0,1.57,47,53,0,3,0.0682,MODERATE
+Bajra,87,52.39,50.0,18.31,16,85,1,0,0.7035,HIGH
+Groundnut,173,50.73,50.0,6.32,38,63,0,0,0.2602,HIGH

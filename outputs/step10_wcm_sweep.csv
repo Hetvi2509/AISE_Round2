@@ -1,0 +1,6 @@
+crop,n,min_rank_corr,mean_rank_corr,verdict
+Rice,129,0.839,0.921,SENSITIVE
+Cotton,425,0.877,0.942,SENSITIVE
+Maize,130,0.776,0.895,SENSITIVE
+Bajra,87,0.971,0.988,STABLE
+Groundnut,174,0.887,0.951,SENSITIVE

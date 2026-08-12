@@ -1,0 +1,7 @@
+test,statistic,p_value,verdict,meaning
+Field-size artifact,r=+0.056,8.485e-02,PASS,health must not depend on how big the field is
+"Range gradient (raw, uncorrected)",r=+0.062,5.821e-02,INFORMATIONAL,reported for continuity; superseded by the two tests below
+Range gradient (soil+NDVI partialled),r=-0.019,5.716e-01,PASS,"a gradient surviving soil texture and independent NDVI is instrument, not agronomy"
+Cross-sensor sign concordance,Capella p10gap +0.139 / S1 VH +0.163 / S2 NDVI +0.243,-,PASS,real ground variation looks the same to independent sensors; artifacts do not
+Crop-label leakage,max mean spread=0.5,-,PASS,"after within-crop normalization, crops should sit at similar means"
+Negative control (unlabeled),n=0,-,N/A,non-agricultural polygons must not score highly

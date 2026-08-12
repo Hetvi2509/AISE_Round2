@@ -1,0 +1,18 @@
+{
+  "2025-06-06": {
+    "soil_moisture_am": 0.15653775896452649,
+    "vegetation_water_content_am": 1.3758215066752857
+  },
+  "2025-06-19": {
+    "soil_moisture_am": 0.36504674221895916,
+    "vegetation_water_content_am": 1.4579038242750528
+  },
+  "2025-08-14": {
+    "soil_moisture_am": 0.23656627186868764,
+    "vegetation_water_content_am": 1.8327290046064162
+  },
+  "2025-10-13": {
+    "soil_moisture_am": 0.20461367457350596,
+    "vegetation_water_content_am": 2.0596872190885906
+  }
+}

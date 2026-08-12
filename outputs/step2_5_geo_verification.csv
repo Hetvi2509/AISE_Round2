@@ -1,0 +1,7 @@
+crop,n,v6_r,v6_sig,v15_r,v15_sig,gain
+Bajra,86,0.843,YES,0.863,YES,0.019
+Cotton,389,0.242,YES,0.288,YES,0.046
+Groundnut,170,0.603,YES,0.631,YES,0.028
+Maize,112,0.153,no,0.339,YES,0.186
+Rice,126,0.08,no,0.089,no,0.009
+POOLED,886,0.397,YES,0.453,YES,0.056

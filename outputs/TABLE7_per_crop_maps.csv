@@ -1,0 +1,6 @@
+crop,n_farms,area_ha,n_scored,pct_measured_of_scored,n_unscored,n_evidence_locked,mean_health,health_p5_p95,mean_yield_t_ha,production_t
+Rice,130,55.71,123,81.3,7,45,50.1,46-54,2.047,114.8
+Cotton,448,152.42,407,31.9,41,4,50.3,46-56,0.807,121.1
+Maize,128,53.73,66,100.0,62,66,49.9,47-52,1.731,81.0
+Bajra,87,61.18,83,72.3,4,0,52.4,23-82,1.819,119.7
+Groundnut,173,124.49,170,51.8,3,0,50.7,42-62,2.142,279.7

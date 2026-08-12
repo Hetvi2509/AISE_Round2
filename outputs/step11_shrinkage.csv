@@ -1,0 +1,6 @@
+crop,n,w_c,w_c_source,w_eff_mean,rank_corr_pre_post,std_before,std_after
+Rice,129,0.0865,optical (independent),0.0777,0.984,28.98,2.33
+Cotton,425,0.1476,optical (independent),0.1038,0.978,28.9,3.11
+Maize,130,0.0682,optical (independent),0.0536,0.971,28.98,1.51
+Bajra,87,0.7035,optical (independent),0.6049,0.99,29.03,18.33
+Groundnut,174,0.2602,optical (independent),0.2022,0.983,28.95,6.27

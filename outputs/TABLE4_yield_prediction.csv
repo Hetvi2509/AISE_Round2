@@ -1,0 +1,6 @@
+crop_type,n_farms,total_area_ha,mean_yield_t_ha,median_yield_t_ha,std_yield,min_yield,max_yield,total_production_t,apy_anchor_t_ha,yield_confidence,label_source
+Rice,130,55.715,2.047,2.01,0.434,1.26,3.49,114.768,2.067,HIGH,measured
+Cotton,448,152.422,0.807,0.64,0.506,0.29,3.2,121.093,0.677,MEDIUM,prior-driven
+Maize,128,53.732,1.731,1.595,0.514,0.99,4.0,80.95,1.731,HIGH,measured
+Bajra,87,61.177,1.819,1.57,0.914,0.64,4.5,119.669,1.826,HIGH,measured
+Groundnut,173,124.494,2.142,1.92,1.021,0.92,9.31,279.65,2.145,HIGH,measured

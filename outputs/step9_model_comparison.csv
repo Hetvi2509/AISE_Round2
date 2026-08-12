@@ -1,0 +1,4 @@
+model,cv_r2_mean,cv_r2_std,cv_mae
+Ridge (linear),0.514,0.015,16.83
+RandomForest,0.542,0.016,15.85
+GradientBoosting,0.487,0.023,16.41

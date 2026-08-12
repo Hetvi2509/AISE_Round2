@@ -1,0 +1,3 @@
+index,ndvi_r_weighted,size_r,size_p,size_test,Baj,Cot,Gro,Mai,Ric
+v7 composite (wcm+cv+shape),0.362,0.054,1.0e-01,PASS,0.83,0.23,0.54,0.24,0.31
+v8 composite (delta+p10gap),0.424,0.024,4.7e-01,PASS,0.84,0.38,0.51,0.26,0.29

@@ -1,0 +1,3 @@
+variant,ndvi_r_weighted
+integral A: Jun+Aug WCM,0.247
+integral B: Oct-anchored,0.335

@@ -1,0 +1,50 @@
+{
+  "2025-06-06": {
+    "incidence_deg": 35.24410592460588,
+    "r_uncorrected": 0.0707,
+    "dy_px": 5,
+    "dx_px": 5,
+    "dy_m": 50.0,
+    "dx_m": 50.0,
+    "offset_magnitude_m": 70.7,
+    "r_corrected": 0.326,
+    "improvement_factor": 4.6,
+    "s1_reference": "s1_2025-06-12.tif"
+  },
+  "2025-06-19": {
+    "incidence_deg": 28.76827008275439,
+    "r_uncorrected": -0.0178,
+    "dy_px": 7,
+    "dx_px": 6,
+    "dy_m": 70.0,
+    "dx_m": 60.0,
+    "offset_magnitude_m": 92.2,
+    "r_corrected": 0.0924,
+    "improvement_factor": null,
+    "s1_reference": "s1_2025-06-24.tif"
+  },
+  "2025-08-14": {
+    "incidence_deg": 28.69211552018547,
+    "r_uncorrected": 0.0306,
+    "dy_px": 7,
+    "dx_px": 6,
+    "dy_m": 70.0,
+    "dx_m": 60.0,
+    "offset_magnitude_m": 92.2,
+    "r_corrected": 0.3037,
+    "improvement_factor": 9.9,
+    "s1_reference": "s1_2025-08-23.tif"
+  },
+  "2025-10-13": {
+    "incidence_deg": 31.52778692674072,
+    "r_uncorrected": 0.0681,
+    "dy_px": 6,
+    "dx_px": 5,
+    "dy_m": 60.0,
+    "dx_m": 50.0,
+    "offset_magnitude_m": 78.1,
+    "r_corrected": 0.3373,
+    "improvement_factor": 5.0,
+    "s1_reference": "s1_2025-10-10.tif"
+  }
+}
